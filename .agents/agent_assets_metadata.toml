@@ -35,3 +35,9 @@ id = "vet8ytwNbJ1VF-_Bv91y0"
 uri = "file://exports/puresmile-dental-project.tar.gz"
 type = "unspecified"
 title = "PureSmile Dental — Full Project (tar.gz)"
+
+[[outputs]]
+id = "0g_m_oMcyEtmaAub5pMb7"
+uri = "file://exports/puresmile-dental-project.zip"
+type = "unspecified"
+title = "PureSmile Dental — Full Project (zip)"
