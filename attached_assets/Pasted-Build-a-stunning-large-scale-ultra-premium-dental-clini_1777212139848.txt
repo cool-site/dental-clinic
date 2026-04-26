@@ -1,0 +1,124 @@
+Build a stunning, large-scale, ultra-premium dental clinic website for "PureSmile Dental & Implant Center" — a USA-based world-class dental practice located in Beverly Hills, California. This should look better than any dental clinic website in the USA — Apple.com level quality.
+
+TECH STACK:
+- Single HTML file with embedded CSS and JavaScript
+- Use Three.js (CDN) for 3D background particle effects
+- Use GSAP (CDN) for smooth professional animations
+- Use AOS library (CDN) for scroll animations
+- Fully responsive (mobile + desktop)
+
+COLOR SCHEME:
+- Primary gradient: Deep navy (#0A1628) to royal blue (#1B3A6B)
+- Accent: Electric blue (#4A90D9) and bright cyan (#00D4FF)
+- Glass cards: rgba(255,255,255,0.08) with backdrop-filter blur
+- Text: White and light blue
+- Font: Google Fonts — "Inter" for body, "Playfair Display" for headings
+
+3D & VISUAL EFFECTS:
+- Three.js animated particle field in hero background (floating blue/white dots)
+- Glassmorphism cards throughout (frosted glass effect)
+- Smooth parallax scrolling on all sections
+- Neon glow effects on buttons and accents
+- 3D card hover effects (rotateX, rotateY with perspective)
+- Gradient text animations on headings
+- Floating tooth/dental icons with CSS 3D animation
+- Cursor glow effect following mouse
+
+SECTIONS TO BUILD:
+
+1. NAVBAR
+- Transparent on top, dark blur on scroll
+- Logo: animated tooth icon + "PureSmile Dental"
+- Nav links with hover underline animation
+- "Book Appointment" button with glowing border
+- Mobile hamburger with smooth animation
+
+2. HERO SECTION (full screen)
+- Three.js particle background (blue floating particles)
+- Large bold headline with gradient text animation:
+  "Beverly Hills' Most Trusted Smile Specialists"
+- Subheadline: "Where cutting-edge technology meets compassionate care — transforming smiles across California since 2008."
+- Two CTA buttons with glow effect: "Book Free Consultation" + "Explore Services"
+- Animated scroll indicator arrow
+- Floating 3D dental stats cards (animated numbers): 15+ Years, 8,000+ Patients, 98% Satisfaction, 12 Awards
+
+3. TRUST STRIP
+- 5 animated counter badges that count up on scroll:
+  * 15+ Years Experience
+  * 8,000+ Happy Patients
+  * 10 Expert Doctors
+  * 12 Awards Won
+  * 3 Locations
+
+4. ABOUT SECTION
+- Split layout: left text + right image
+- Headline: "A Legacy of Excellence in Dental Care"
+- Paragraph: "At PureSmile Dental & Implant Center, we combine the latest dental innovations with a warm, patient-first approach. Our Beverly Hills clinic has been the go-to destination for celebrities, executives, and families seeking world-class dental care."
+- Glassmorphism card with clinic highlights
+- Animated timeline: 2008 Founded, 2013 Expanded, 2018 Award Winner, 2024 Beverly Hills #1 Rated
+
+5. SERVICES SECTION
+- Large grid of 8 service cards with glassmorphism
+- Services: General Dentistry, Teeth Whitening, Dental Implants, Orthodontics & Invisalign, Emergency Care, Cosmetic Dentistry, Root Canal Therapy, Pediatric Dentistry
+- 3D card flip on hover to reveal details
+- Icons with neon glow
+
+6. WHY CHOOSE US SECTION
+- Full-width dark section with animated icons
+- 4 reasons: State-of-the-Art Technology, 100% Pain-Free Treatment, Board-Certified Specialists, Flexible Payment Plans
+
+7. DOCTORS SECTION
+- 3 doctor profile cards with glassmorphism
+- Dr. Emily Carter — Lead Cosmetic Dentist, 18 yrs experience
+- Dr. James Rodriguez — Implant & Oral Surgery Specialist, 14 yrs experience
+- Dr. Sarah Kim — Orthodontics & Invisalign Expert, 11 yrs experience
+- Hover: card lifts with 3D tilt effect
+
+8. TESTIMONIALS SECTION
+- Auto-sliding testimonial carousel
+- Star ratings, patient photos (use Unsplash avatars), quotes
+- Smooth slide animation
+
+9. APPOINTMENT BOOKING SECTION
+- Full-width dark section with glassmorphism form
+- Form fields:
+  * Full Name
+  * Phone Number
+  * Email Address
+  * Service Needed (dropdown with all 8 services)
+  * Preferred Date
+  * Preferred Time (Morning / Afternoon / Evening)
+  * Message / Special Request
+- Use Formspree:
+  
+
+- Hidden field: 
+- On submit: animated green checkmark success message
+- Glowing submit button with pulse animation
+
+10. CONTACT SECTION
+- Three columns in glassmorphism cards:
+  * Address: 9100 Wilshire Blvd, Suite 350, Beverly Hills, CA 90210
+  * Phone: (310) 888-0247 | Email: hello@puresmile dental.com
+  * Hours: Mon–Fri 8:00am–7:00pm | Sat 9:00am–4:00pm | Sun Closed
+- Embed Google Maps iframe for Beverly Hills, CA location:
+  Use this iframe src: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.147!2d-118.4003!3d34.0736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04d6d147ab%3A0xd6c7c379fd081ed1!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1234567890
+- Map should be inside a glassmorphism card, rounded corners
+
+11. FOOTER
+- Dark gradient background
+- Logo + tagline: "Transforming Smiles, Changing Lives"
+- 4 column links: Services, About, Contact, Patient Resources
+- Animated social media icons (Facebook, Instagram, Twitter, YouTube)
+- Copyright: © 2025 PureSmile Dental & Implant Center. All Rights Reserved.
+
+DESIGN REQUIREMENTS:
+- Every section must feel premium — Apple.com level quality
+- Smooth 60fps animations throughout
+- Loading screen with animated tooth logo + "PureSmile Dental" text
+- Back-to-top button with smooth scroll
+- All images from Unsplash (use direct CDN URLs, dental/clinic related)
+- No broken elements
+- Performance optimized
+
+Make everything in ONE index.html file with all CSS and JS embedded inside.

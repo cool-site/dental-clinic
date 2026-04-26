@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "DNHKzK8NcNqwijZ9B_lgf"
+uri = "file://artifacts/puresmile-dental/public/images/clinic-interior.png"
+type = "image"
+title = "Luxury dental clinic interior"
+
+[[generated]]
+id = "2niC356JUkXmxvLRZcs4a"
+uri = "file://artifacts/puresmile-dental/public/images/dr-emily.png"
+type = "image"
+title = "Dr. Emily Carter portrait"
+
+[[generated]]
+id = "h33sjtCThpQIqfMx9NolN"
+uri = "file://artifacts/puresmile-dental/public/images/dr-james.png"
+type = "image"
+title = "Dr. James Rodriguez portrait"
+
+[[generated]]
+id = "JuAuzDoG90ggKFEsGUEDF"
+uri = "file://artifacts/puresmile-dental/public/images/dr-sarah.png"
+type = "image"
+title = "Dr. Sarah Kim portrait"
+
+[[generated]]
+id = "BL0Ij0ytOdOLo0EwoFAKl"
+uri = "file://artifacts/puresmile-dental/public/images/hero-tooth.png"
+type = "image"
+title = "Glowing 3D ceramic tooth"

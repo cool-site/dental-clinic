@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "PureSmile Dental"
+version = "1.0.0"
+id = "artifacts/puresmile-dental"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18718
+
+[services.development]
+run = "pnpm --filter @workspace/puresmile-dental run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/puresmile-dental", "run", "build" ]
+publicDir = "artifacts/puresmile-dental/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18718"
+BASE_PATH = "/"
