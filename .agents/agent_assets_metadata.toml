@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "DNHKzK8NcNqwijZ9B_lgf"
@@ -30,3 +29,9 @@ id = "BL0Ij0ytOdOLo0EwoFAKl"
 uri = "file://artifacts/puresmile-dental/public/images/hero-tooth.png"
 type = "image"
 title = "Glowing 3D ceramic tooth"
+
+[[outputs]]
+id = "vet8ytwNbJ1VF-_Bv91y0"
+uri = "file://exports/puresmile-dental-project.tar.gz"
+type = "unspecified"
+title = "PureSmile Dental — Full Project (tar.gz)"
